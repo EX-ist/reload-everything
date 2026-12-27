@@ -14,11 +14,11 @@ The settings screen is opened from [Mod Menu](https://modrinth.com/mod/modmenu):
 
 ## Requirements
 
-- Minecraft 26.3
-- Fabric Loader 0.19.3
-- Fabric API 0.161.0+26.3
-- Cloth Config API 26.3.159
-- Mod Menu 21.0.1 (optional, needed to open the settings screen)
+- Minecraft 26.4.x (built against 26.4.1)
+- Fabric Loader 0.20.1
+- Fabric API 0.170.1+26.4.1
+- Cloth Config API 26.4.173
+- Mod Menu 22.0.0-rc.3 (optional, needed to open the settings screen)
 - Java 25
 
 ## Building

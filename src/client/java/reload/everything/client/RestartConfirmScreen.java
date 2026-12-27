@@ -74,8 +74,8 @@ public class RestartConfirmScreen extends Screen {
     }
 
     @Override
-    public void extractRenderState(GuiGraphicsExtractor graphics, int mouseX, int mouseY, float delta) {
-        super.extractRenderState(graphics, mouseX, mouseY, delta);
+    public void extractRenderState(GuiGraphicsExtractor graphics) {
+        super.extractRenderState(graphics);
 
         String text = Component.translatable(this.messageKey).getString();
         int x = this.width / 2 - this.font.width(text) / 2;

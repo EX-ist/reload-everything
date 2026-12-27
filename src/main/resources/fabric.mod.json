@@ -35,14 +35,14 @@
     }
   ],
   "depends": {
-    "fabricloader": ">=0.19.3",
-    "minecraft": "~26.3",
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
     "java": ">=25",
     "fabric-api": "*",
-    "cloth-config": ">=26.3.159"
+    "cloth-config": ">=26.4.173"
   },
   "suggests": {
     "fastquit": "*",
-    "modmenu": ">=21.0.1"
+    "modmenu": ">=22.0.0-rc.3"
   }
 }
